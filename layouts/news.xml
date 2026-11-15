@@ -1,6 +1,6 @@
 <rss version="2.0">
   <channel>
-    <title :text="$site.title.suffix(' — News')"></title>
+    <title :text="$site.title.suffix(' / News')"></title>
     <link :text="$site.host_url.addPath($page.link())"></link>
     <description>News and announcements from EuroZig.</description>
     <generator>Zine -- https://zine-ssg.io</generator>

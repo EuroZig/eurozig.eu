@@ -1,5 +1,5 @@
 ---
-.title = "Events — EuroZig",
+.title = "Events / EuroZig",
 .date = .date("2026-01-01T00:00:00"),
 .layout = "events.shtml",
 .custom = {
