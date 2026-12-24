@@ -1,6 +1,6 @@
 ---
 .title = "EuroZig wishes a Merry Christmas",
-.date = .date("2026-12-23T00:00:00"),
+.date = .date("2026-12-24T00:00:00"),
 .description = "A Merry Christmas to all Ziguanas and EuroZig members.",
 .layout = "post.shtml",
 ---
